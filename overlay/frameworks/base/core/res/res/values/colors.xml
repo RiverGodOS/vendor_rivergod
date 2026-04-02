@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RiverGod OS - Color Palette
+    Основная цветовая схема системы
+-->
+<resources>
+    <!-- ── Основные цвета RiverGod ── -->
+    <!-- Синий как основной акцент (речной) -->
+    <color name="rivergod_primary">#1E90FF</color>
+    <color name="rivergod_primary_dark">#104E8B</color>
+    <color name="rivergod_primary_light">#63B3FF</color>
+    <color name="rivergod_accent">#00CED1</color>
+
+    <!-- Фоны -->
+    <color name="rivergod_background_dark">#0D1117</color>
+    <color name="rivergod_background_dark_card">#161B22</color>
+    <color name="rivergod_background_light">#F0F4FF</color>
+
+    <!-- Текст -->
+    <color name="rivergod_text_primary_dark">#FFFFFF</color>
+    <color name="rivergod_text_secondary_dark">#8B949E</color>
+    <color name="rivergod_text_primary_light">#0D1117</color>
+    <color name="rivergod_text_secondary_light">#6E7681</color>
+
+    <!-- ── Переопределяем системные цвета AOSP ── -->
+    <color name="system_accent1_100">#D0E8FF</color>
+    <color name="system_accent1_200">#9ECFFF</color>
+    <color name="system_accent1_300">#63B3FF</color>
+    <color name="system_accent1_400">#3D9BFF</color>
+    <color name="system_accent1_500">#1E90FF</color>
+    <color name="system_accent1_600">#1A7DE0</color>
+    <color name="system_accent1_700">#155FAA</color>
+    <color name="system_accent1_800">#104E8B</color>
+    <color name="system_accent1_900">#0A3566</color>
+
+    <color name="system_accent2_100">#CCFAFF</color>
+    <color name="system_accent2_200">#99F5FF</color>
+    <color name="system_accent2_300">#66EFFF</color>
+    <color name="system_accent2_400">#33EAFF</color>
+    <color name="system_accent2_500">#00CED1</color>
+    <color name="system_accent2_600">#00A3A6</color>
+    <color name="system_accent2_700">#007A7C</color>
+    <color name="system_accent2_800">#005153</color>
+    <color name="system_accent2_900">#002829</color>
+
+    <!-- Нейтральные -->
+    <color name="system_neutral1_0">#FFFFFF</color>
+    <color name="system_neutral1_10">#F8FAFF</color>
+    <color name="system_neutral1_50">#EEF2F8</color>
+    <color name="system_neutral1_100">#DCE3EE</color>
+    <color name="system_neutral1_200">#C0C9D8</color>
+    <color name="system_neutral1_300">#9BAABB</color>
+    <color name="system_neutral1_400">#768A9E</color>
+    <color name="system_neutral1_500">#566A7F</color>
+    <color name="system_neutral1_600">#3F5265</color>
+    <color name="system_neutral1_700">#2B3B4E</color>
+    <color name="system_neutral1_800">#1A2636</color>
+    <color name="system_neutral1_900">#0D1521</color>
+    <color name="system_neutral1_1000">#000000</color>
+</resources>

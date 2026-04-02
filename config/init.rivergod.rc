@@ -1,0 +1,21 @@
+# RiverGod OS - Main init script
+# Запускает God Mode если был включён до перезагрузки
+
+on property:sys.boot_completed=1
+    # Применяем God Mode при загрузке (если был включён)
+    start rivergod_godmode_boot
+
+service rivergod_godmode_boot /vendor/bin/sh /vendor/etc/rivergod/init.rivergod.godmode.sh
+    class late_start
+    user root
+    group root system
+    oneshot
+    disabled
+
+on property:rivergod.godmode=1
+    start rivergod_godmode_boot
+
+on property:rivergod.godmode=0
+    exec /vendor/bin/sh -c "echo schedutil > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor"
+    exec /vendor/bin/sh -c "echo enabled > /sys/class/thermal/thermal_zone0/mode"
+    exec /vendor/bin/sh -c "echo 0 > /proc/sys/kernel/sched_boost"

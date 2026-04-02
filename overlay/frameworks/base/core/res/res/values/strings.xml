@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RiverGod OS - Framework Overlay
+    Переопределяем брендинг AOSP на RiverGod
+-->
+<resources>
+    <!-- Название системы -->
+    <string name="android_system_label" translatable="false">RiverGod OS</string>
+
+    <!-- Статусбар и шторка -->
+    <string name="status_bar_settings_settings_button">Настройки RiverGod</string>
+    <string name="quick_settings_header_show_provider_info">RiverGod OS</string>
+
+    <!-- SetupWizard -->
+    <string name="setup_wizard_product_name" translatable="false">RiverGod OS</string>
+
+    <!-- Экран блокировки -->
+    <string name="keyguard_accessibility_unlock_hint">Разблокировать RiverGod OS</string>
+
+    <!-- About screen в стандартных Settings -->
+    <string name="about_phone_title">О RiverGod OS</string>
+    <string name="build_number">Версия RiverGod OS</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title" translatable="false">RiverGod Recovery</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_rivergod">RiverGod OS</string>
+
+    <!-- Диалог выхода -->
+    <string name="reboot_to_bootloader_title">Перезагрузить в загрузчик</string>
+    <string name="reboot_to_recovery_title">Перезагрузить в RiverGod Recovery</string>
+</resources>
